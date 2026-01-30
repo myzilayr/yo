@@ -1,0 +1,7 @@
+// Basic Information
+valentineName: "Belle"                    
+pageTitle: "I have a question..."
+first: {
+        text: "Will you be my Valentine...?",  
+        yesBtn: "Yes!",                            
+        noBtn: "No"                     
